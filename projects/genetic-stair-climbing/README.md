@@ -1,15 +1,19 @@
-# 유전 알고리즘 계단 오르기
+# 유전 알고리즘으로 계단 오르기
 
-관절을 가진 3D 보행 에이전트를 평지에서 학습한 뒤 계단에 적응시킨 시뮬레이션입니다.
+Unity · C# · 물리 시뮬레이션
 
-## 처음 볼 곳
+처음부터 계단을 오르게 하는 대신 평지에서 전진을 학습한 뒤 계단에 적응시키는 3D 시뮬레이션입니다.
 
-[Assets/Scripts](Assets/Scripts/)에서 에이전트 제어와 세대별 학습 흐름을 보세요.
+![Unity에서 관절을 가진 보행 개체를 실행하고 세대 지표를 확인하는 모습](media/simulation.jpg)
 
-## 실행하거나 살펴보는 방법
+## 구현에서 고민한 점
 
-Unity Hub에서 ProjectSettings/ProjectVersion.txt에 적힌 버전으로 열고 Assets/Scenes 안의 실습 장면부터 확인하세요.
+관절에 적용하는 동작을 유전체로 표현하고, 개체를 여러 번 실행해 결과를 비교합니다. 학습 관리, 유전체, 관절 제어를 분리해서 어떤 결과로 다음 세대를 선택하고 어떤 값이 실제 관절에 적용되는지 나눠 볼 수 있습니다.
 
-## 공개 범위
+## 코드 읽는 순서
 
-빌드·캐시·실행 로그는 제외했습니다. 실제 로봇 실험은 아닙니다.
+[GAManager.cs](Assets/Scripts/GAManager.cs) → [Genome.cs](Assets/Scripts/Genome.cs) → [RagdollAgent.cs](Assets/Scripts/RagdollAgent.cs).
+
+## 실행·공개 범위
+
+[ProjectVersion.txt](ProjectSettings/ProjectVersion.txt)에 적힌 Unity 버전과 Assets/Scenes를 참고하세요. 실제 로봇에서 검증한 결과는 아닙니다.

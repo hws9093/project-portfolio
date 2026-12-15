@@ -1,29 +1,28 @@
-# 개발 프로젝트 모음
+# 개발 포트폴리오
 
-게임, 앱, 그래픽스, AI 실험을 정리했습니다. 각 프로젝트에 무엇을 만들었는지, 어디부터 읽으면 좋은지, 실행에 필요한 것과 공개하지 않은 범위를 적었습니다.
+게임의 조작과 규칙을 구현하고, 화면에서 본 결과가 어떤 계산에서 나왔는지 코드로 확인하는 작업을 해왔습니다. 게임, 그래픽스, 시뮬레이션에서 풀었던 문제를 중심으로 정리했습니다.
 
-| 프로젝트 | 기술 |
-| --- | --- |
-| [The Crane](projects/the-crane/) | Unity · C# · 팀 프로젝트 |
-| [정령의 유적](projects/spirit-ruins/) | Unity · C# |
-| [New Run](projects/new-run/) | TypeScript · React Native 프로젝트 |
-| [페트병 라벨링과 YOLO](projects/pet-bottle-detection/) | Python · Roboflow · YOLO |
-| [CPU 레이트레이서](projects/cpu-raytracer/) | C++17 · CMake |
-| [지구–화성 호만 전이](projects/hohmann-transfer/) | Unity · C# |
-| [베지에 회전체 렌더러](projects/bezier-revolution/) | C++17 · Direct3D 11 · HLSL |
-| [장애인 화재 대피 시뮬레이션](projects/accessible-fire-evacuation/) | Unity · C# · 접근성 |
-| [유전 알고리즘 계단 오르기](projects/genetic-stair-climbing/) | Unity · C# · 유전 알고리즘 |
-| [뽑기: 인형뽑기방 프로토타입](projects/claw-machine/) | Unity · C# |
-| [FPS 프로토타입](projects/fps-prototype/) | Unity · C# |
-| [C++ 2D 엔진과 서바이버 게임](projects/survivor-engine/) | C++ · 2D 엔진 |
-| [이동 중 화면 사용: 경로 단서 실험](projects/route-cue/) | Python |
+## 대표작
 
-처음이라면 [CPU 레이트레이서](projects/cpu-raytracer/)에서 그래픽스 코드를, [정령의 유적](projects/spirit-ruins/)에서 Unity 게임 로직을 추천합니다. 소개 문서 또는 일부 소스만 있는 프로젝트는 실행 가능한 배포본이 아닙니다.
+| 프로젝트 | 살펴볼 구현 | 공개본 |
+| --- | --- | --- |
+| [정령의 유적](projects/spirit-ruins/) | 정령 능력을 활용한 이동과 챕터별 보스 패턴 | Unity 코드 |
+| [CPU 레이트레이서](projects/cpu-raytracer/) | 광선 교차부터 그림자와 반사까지 | 빌드 가능한 C++ 코드·테스트 |
+| [유전 알고리즘으로 계단 오르기](projects/genetic-stair-climbing/) | 관절 제어, 유전체, 세대 학습을 분리한 보행 시뮬레이션 | Unity 코드·장면 |
+| [New Run](projects/new-run/) | 완주 표시와 팀 트랙에서의 위치 겹침 처리 | TypeScript 코드·예제 테스트 |
 
-## 사용 권한
+[![구와 평면의 반사 및 그림자를 계산한 CPU 렌더링](projects/cpu-raytracer/media/render.jpg)](projects/cpu-raytracer/)
 
-별도 라이선스가 명시되지 않은 코드는 공개되어 있어도 재배포나 사용 권한을 별도로 부여하지 않습니다. 팀 코드, 개인 자료, 자격 증명과 권한을 확인하지 못한 에셋은 포함하지 않았습니다. 보안 문제는 [비공개 신고](https://github.com/hws9093/project-portfolio/security/advisories/new)로 알려 주세요. 토큰이나 개인정보는 첨부하지 말아 주세요.
+*CPU 레이트레이서에서 직접 출력한 이미지. 렌더링 과정은 프로젝트 페이지에서 코드와 연결해 설명했습니다.*
 
-## 추가 실습
+## 다른 작업
 
-- [공부 시간 배분 도구](projects/study-time-planner/): Python · Streamlit
+- **게임과 엔진:** [The Crane](projects/the-crane/) · [뽑기](projects/claw-machine/) · [FPS 프로토타입](projects/fps-prototype/) · [C++ 2D 엔진과 서바이버 게임](projects/survivor-engine/)
+- **그래픽스와 시뮬레이션:** [베지에 회전체](projects/bezier-revolution/) · [지구–화성 호만 전이](projects/hohmann-transfer/) · [장애인 화재 대피](projects/accessible-fire-evacuation/)
+- **AI와 생활 도구:** [페트병 검출](projects/pet-bottle-detection/) · [이동 중 화면 사용 실험](projects/route-cue/) · [공부 시간 배분 도구](projects/study-time-planner/)
+
+각 프로젝트의 **코드 읽는 순서**와 **실행·공개 범위**를 확인해 주세요. 일부 Unity 프로젝트는 외부 에셋을 뺀 코드 공개본입니다. 팀 저장소, 운영 설정, 실사용 데이터는 포함하지 않습니다.
+
+## 사용 권한과 보안
+
+별도 라이선스가 명시되지 않은 코드에는 공개만으로 재배포 권한이나 오픈소스 라이선스가 부여되지 않습니다. 보안 문제는 [비공개 신고 방법](SECURITY.md)을 참고해 주세요.

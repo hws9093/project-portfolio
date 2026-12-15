@@ -8,6 +8,7 @@ export function crewTrackLayout(members:readonly Member[],width:number){
  const travel=trackWidth-size-padding*2,ends:number[]=[],positions=new Map<string,{x:number;y:number;row:number}>();
  for(const m of [...clean].sort((a,b)=>a.km-b.km||a.id.localeCompare(b.id))){
   const x=padding+travel*m.km/axisKm;
+  // Reuse the first non-overlapping row. Never change x to resolve a collision.
   let row=ends.findIndex(end=>end+gap<=x);
   if(row<0)row=ends.length;
   ends[row]=x+size;positions.set(m.id,{x,y:100+row*pitch,row});

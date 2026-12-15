@@ -1,15 +1,17 @@
 # 정령의 유적
 
-정령의 능력을 바꿔 이동하고 보스 패턴을 공략하는 2D 액션 플랫포머입니다.
+Unity · C# · 2D 액션 플랫포머
 
-## 처음 볼 곳
+여섯 정령의 능력을 바꿔 지형을 통과하고, 공격 패턴에 맞춰 보스를 공략하는 게임입니다.
 
-[Assets/Campaign](Assets/Campaign/)에서 능력, 적, 구역 진행을 맡은 스크립트를 보세요.
+## 구현에서 고민한 점
 
-## 실행하거나 살펴보는 방법
+이동과 능력 사용이 섞여도 조작을 예측할 수 있게 이동 코드를 따로 두었습니다. 챕터별 보스 로직은 캠페인 코드에 분리해, 이동 규칙 전체를 건드리지 않고 공격 패턴을 읽을 수 있게 했습니다.
 
-Unity Hub에서 ProjectSettings/ProjectVersion.txt에 적힌 버전을 확인하세요. 외부 에셋을 제외한 공개본이므로 원본과 동일한 플레이를 보장하지 않습니다.
+## 코드 읽는 순서
 
-## 공개 범위
+[CampaignMotor.cs](Assets/Scripts/CampaignMotor.cs) → [CampaignBossClimax.cs](Assets/Campaign/CampaignBossClimax.cs). 이동 코드와 보스 공격 코드가 어디서 나뉘는지 보기 좋습니다.
 
-코드 중심 공개본입니다. 재배포 권한을 확인하지 못한 모델·스프라이트·폰트·사운드 등과 빌드·캐시는 제외했습니다.
+## 실행·공개 범위
+
+전체 플레이에 필요한 외부 아트·사운드는 빠져 있습니다. Unity 버전은 [ProjectVersion.txt](ProjectSettings/ProjectVersion.txt)를 참고하세요.

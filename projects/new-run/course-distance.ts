@@ -4,6 +4,7 @@ export function courseDistanceProgress(goalKm: number | null | undefined, measur
   const goalMetres = goalKm * 1000;
   if (crossed) return {distanceLabel: `${goalKm.toFixed(2)} km`, remainingLabel: '0 m', percent: 100};
   if (measuredMetres === undefined || !Number.isFinite(measuredMetres) || measuredMetres < 0) return null;
+  // A measured threshold alone does not confirm a finish.
   if (measuredMetres >= goalMetres) {
     return {distanceLabel: '통과 확인 중', remainingLabel: '통과 확인 중', percent: 99};
   }
