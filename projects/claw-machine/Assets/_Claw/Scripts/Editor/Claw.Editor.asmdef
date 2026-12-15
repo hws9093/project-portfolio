@@ -1,0 +1,23 @@
+{
+    "name": "Claw.Editor",
+    "rootNamespace": "Claw.EditorTools",
+    "references": [
+        "Claw.Runtime",
+        "Unity.InputSystem",
+        "Unity.Cinemachine",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Core.Editor",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Editor",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

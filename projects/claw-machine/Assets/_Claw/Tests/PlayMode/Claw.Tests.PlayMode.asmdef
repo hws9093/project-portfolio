@@ -1,0 +1,20 @@
+{
+    "name": "Claw.Tests.PlayMode",
+    "rootNamespace": "Claw.Tests",
+    "references": [
+        "Claw.Runtime",
+        "Unity.Cinemachine",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
